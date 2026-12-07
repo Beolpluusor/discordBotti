@@ -24,12 +24,15 @@ client.on('messageCreate', (message) => {
 
     if (message.content === 'noppa!') {
         const luku = Math.floor(Math.random() * 6) + 1;
-        message.reply('Heitit numeron ${luku}');
+        message.reply(`Heitit numeron ${luku}`);
     }
 
     if (message.content === '!aika') {
         message.reply(new Date().toLocaleString('fi-FI'));
     } 
     
+    if (message.content === '!command') {
+        message.reply('all your base are belong to us!');
+    }
 });
 client.login(process.env.TOKEN);
