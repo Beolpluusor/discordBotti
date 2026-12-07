@@ -22,14 +22,6 @@ client.on('messageCreate', (message) => {
         message.reply('Pong!');
     }
 
-});
-
-client.on('messageCreate', (message) => {
-    if (message.author.bot) return;
-
-    if (message.content === '!ping') {
-        message.reply('Pong!');
-
     if (message.content === 'noppa!') {
         const luku = Math.floor(Math.random() * 6) + 1;
         message.reply('Heitit numeron ${luku}');
@@ -38,6 +30,6 @@ client.on('messageCreate', (message) => {
     if (message.content === '!aika') {
         message.reply(new Date().toLocaleString('fi-FI'));
     } 
-    }
+    
 });
 client.login(process.env.TOKEN);
